@@ -1,0 +1,40 @@
+@media (max-width: 1024px) {
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-section p {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: flex;
+    }
+
+    .header nav {
+        position: relative;
+        top: 41px;
+        right: 0;
+        flex-direction: column;
+        background: $white;
+        padding: 20px;
+        width: 200px;
+        gap: 15px;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        max-height: 0;
+        overflow: hidden;
+        -webkit-transition: max-height 0.3s ease;
+        transition: max-height 0.3s ease;
+
+        &.open {
+            max-height: 500px;
+        }
+    }
+}

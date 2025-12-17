@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+       -moz-box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header nav {
+    display: flex;
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+}
+
+.header nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.burger {
+    width: 30px;
+    height: 22px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.burger span {
+    display: block;
+    height: 4px;
+    background: #333;
+    border-radius: 3px;
+    -webkit-transition: 0.3s;
+    transition: 0.3s;
+}
+
+.burger.open span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+.burger.open span:nth-child(2) {
+    opacity: 0;
+}
+.burger.open span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hero-text p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.services-section {
+    width: 90%;
+    margin: 60px auto;
+}
+
+.services-section h3 {
+    color: gray;
+}
+
+.services-section h2 {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.services-section p {
+    width: 50%;
+    color: #444;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: white;
+    -webkit-transition: 0.2s;
+    transition: 0.2s;
+}
+
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: fill;
+}
+
+.card h4 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+
+    .hero-text h1 {
+        font-size: 38px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-section p {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .burger {
+        display: flex;
+    }
+
+    .header nav {
+        position: relative;
+        top: 41px;
+        right: 0;
+        flex-direction: column;
+        background: white;
+        padding: 20px;
+        width: 200px;
+        gap: 15px;
+        border-radius: 0 0 10px 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        max-height: 0;
+        overflow: hidden;
+        -webkit-transition: max-height 0.3s ease;
+        transition: max-height 0.3s ease;
+    }
+
+    .header nav.open {
+        max-height: 500px;
+    }
+}

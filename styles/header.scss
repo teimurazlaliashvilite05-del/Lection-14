@@ -1,0 +1,17 @@
+.header {
+    width: 100%;
+    padding: 20px 50px;
+    @include flex-between;
+
+    nav {
+        display: flex;
+        @include transition(0.3s);
+
+        a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: $dark-color;
+            font-weight: 500;
+        }
+    }
+}

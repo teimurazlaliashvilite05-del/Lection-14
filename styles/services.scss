@@ -1,0 +1,25 @@
+.services-section {
+    width: 90%;
+    margin: 60px auto;
+
+    h3 {
+        color: $gray-color;
+    }
+
+    h2 {
+        margin-top: 5px;
+        margin-bottom: 15px;
+    }
+
+    p {
+        width: 50%;
+        color: $text-color;
+        margin-bottom: 40px;
+    }
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
